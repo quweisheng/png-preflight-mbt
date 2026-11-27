@@ -2,6 +2,8 @@ name = "quweisheng/png-preflight-mbt"
 
 version = "0.1.0"
 
+license = "MIT"
+
 readme = "README.md"
 
 repository = "https://github.com/quweisheng/png-preflight-mbt"

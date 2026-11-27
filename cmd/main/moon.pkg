@@ -1,0 +1,12 @@
+import {
+  "moonbitlang/core/string",
+  "quweisheng/png-preflight-mbt/png",
+}
+
+supported_targets = "js"
+
+pkgtype(kind: "executable")
+
+options(
+  link: { "js": { "format": "cjs" } },
+)
